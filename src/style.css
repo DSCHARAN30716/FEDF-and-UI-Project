@@ -1,0 +1,158 @@
+
+body{
+font-family: Arial, Helvetica, sans-serif;
+margin:0;
+background:#f5f5f5;
+}
+
+/* Navbar */
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#2874f0;
+color:white;
+padding:15px 40px;
+box-shadow:0px 2px 5px rgba(0,0,0,0.2);
+}
+
+.navbar a{
+color:white;
+text-decoration:none;
+margin-left:20px;
+font-weight:bold;
+}
+
+.navbar a:hover{
+text-decoration:underline;
+}
+
+/* Product Grid */
+
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(220px,1fr));
+gap:20px;
+padding:30px;
+}
+
+/* Product Card */
+
+.card{
+background:white;
+border-radius:8px;
+padding:15px;
+text-align:center;
+box-shadow:0px 2px 8px rgba(0,0,0,0.1);
+transition:0.3s;
+}
+
+.card:hover{
+transform:scale(1.05);
+box-shadow:0px 4px 12px rgba(0,0,0,0.2);
+}
+
+.card img{
+height:120px;
+object-fit:contain;
+margin-bottom:10px;
+}
+
+/* Buttons */
+
+button{
+background:#2874f0;
+color:white;
+border:none;
+padding:8px 15px;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+background:#1b5dc9;
+}
+
+/* Forms */
+
+.form{
+width:320px;
+margin:auto;
+margin-top:100px;
+background:white;
+padding:25px;
+border-radius:8px;
+box-shadow:0px 2px 10px rgba(0,0,0,0.2);
+display:flex;
+flex-direction:column;
+gap:12px;
+}
+
+.form input{
+padding:8px;
+border-radius:4px;
+border:1px solid #ccc;
+}
+
+/* Cart Items */
+
+.cart-item{
+background:white;
+padding:15px;
+border-radius:8px;
+margin-bottom:15px;
+box-shadow:0px 2px 6px rgba(0,0,0,0.1);
+}
+
+/* Cart Total */
+
+.cart-total{
+font-size:20px;
+font-weight:bold;
+margin-top:20px;
+}
+
+.navbar{
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:#2874f0;
+color:white;
+padding:15px 30px;
+box-shadow:0px 2px 5px rgba(0,0,0,0.2);
+}
+
+.nav-links{
+display:flex;
+gap:20px;
+}
+
+.nav-links a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+
+.nav-links a:hover{
+text-decoration:underline;
+}
+.cart-item{
+display:flex;
+gap:20px;
+align-items:center;
+background:white;
+padding:15px;
+border-radius:8px;
+margin-bottom:15px;
+box-shadow:0 2px 6px rgba(0,0,0,0.1);
+}
+
+.cart-item img{
+border-radius:6px;
+}
+
+.cart-item button{
+margin:5px;
+}
